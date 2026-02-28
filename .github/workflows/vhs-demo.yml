@@ -1,0 +1,26 @@
+name: VHS Demo
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["**"]
+    paths:
+      - "docs/libterm-packages.tape"
+      - "scripts/list_packages.py"
+      - "*.zip"
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Record demo
+        uses: charmbracelet/vhs-action@v2
+        with:
+          path: docs/libterm-packages.tape
+      - name: Upload gif
+        uses: actions/upload-artifact@v4
+        with:
+          name: libterm-packages-demo
+          path: docs/libterm-packages.gif

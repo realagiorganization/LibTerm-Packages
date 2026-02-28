@@ -1,6 +1,12 @@
 # LibTerm-Packages
 
+[![BDD](https://github.com/realagiorganization/LibTerm-Packages/actions/workflows/bdd.yml/badge.svg)](https://github.com/realagiorganization/LibTerm-Packages/actions/workflows/bdd.yml)
+
 [LibTerm](https://github.com/ColdGrub1384/LibTerm) has a package manager. You can submit your all commands by opening a pull request.
+
+## Demo
+
+![LibTerm packages demo](docs/libterm-packages.gif)
 
 ## Contributing
 
